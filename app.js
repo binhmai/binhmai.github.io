@@ -287,16 +287,27 @@ function initPublicationControls(pubData) {
   });
 
   const firstBtn = document.getElementById("toggle-first-author");
+  const corrBtn = document.getElementById("toggle-corresponding");
+
   firstBtn.addEventListener("click", () => {
     state.firstAuthorOnly = !state.firstAuthorOnly;
+    if (state.firstAuthorOnly && state.correspondingOnly) {
+      state.correspondingOnly = false;
+      corrBtn.classList.remove("is-active");
+      corrBtn.setAttribute("aria-pressed", "false");
+    }
     firstBtn.classList.toggle("is-active", state.firstAuthorOnly);
     firstBtn.setAttribute("aria-pressed", String(state.firstAuthorOnly));
     renderPublications();
   });
 
-  const corrBtn = document.getElementById("toggle-corresponding");
   corrBtn.addEventListener("click", () => {
     state.correspondingOnly = !state.correspondingOnly;
+    if (state.correspondingOnly && state.firstAuthorOnly) {
+      state.firstAuthorOnly = false;
+      firstBtn.classList.remove("is-active");
+      firstBtn.setAttribute("aria-pressed", "false");
+    }
     corrBtn.classList.toggle("is-active", state.correspondingOnly);
     corrBtn.setAttribute("aria-pressed", String(state.correspondingOnly));
     renderPublications();
