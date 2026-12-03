@@ -36,7 +36,7 @@
     {
       "title": "De Novo Enzyme Design",
       "category": "Biocatalysis",
-      "description": "Integrated ML/AI frameworks for protein generation, structure prediction, and co-optimization of sequence, structure, and catalytic function (RFdiffusion, AlphaFold, Rosetta, and Chai-1)."
+      "description": "Integrated ML/AI frameworks for protein design, structure prediction, and co-optimization of sequence, structure, and catalytic function."
     },
     {
       "title": "Protein Dynamics & Binding Free Energy",
