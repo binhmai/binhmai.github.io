@@ -21,7 +21,7 @@
     {
       "title": "Organic & Organometallic Reactivity",
       "category": "Homogeneous Catalysis",
-      "description": "Theoretical investigations of reactivity, mechanism, and stereoselectivity in organic and transition-metal-catalyzed reactions using DFT and energy decomposition analysis."
+      "description": "Theoretical investigations of mechanism, reactivity, and selectivity in organic and transition-metal-catalyzed reactions using DFT and energy decomposition analysis."
     },
     {
       "title": "Computational Catalyst Design & ML",
@@ -31,7 +31,7 @@
     {
       "title": "Multiscale Enzymatic Simulations",
       "category": "Biocatalysis",
-      "description": "Multiscale QM/MM and molecular dynamics simulations of enzymatic reaction mechanisms, radical rebound, and stereoselectivity in nonheme iron, heme P411, and photobiocatalytic systems."
+      "description": "Multiscale QM/MM and MD simulations of reaction mechanisms and selectivity in metalloenzymes and photobiocatalytic systems."
     },
     {
       "title": "De Novo Enzyme Design",
@@ -41,7 +41,7 @@
     {
       "title": "Protein Dynamics & Binding Free Energy",
       "category": "Biosimulations & Drug Design",
-      "description": "Classical and enhanced-sampling molecular dynamics simulations for protein conformational dynamics, protein–ligand affinity, and protein–protein binding free energy calculations."
+      "description": "Classical and enhanced-sampling molecular dynamics simulations for protein conformational dynamics and protein–ligand binding free energy calculations."
     },
     {
       "title": "Solid-State Materials & Photophysics",
