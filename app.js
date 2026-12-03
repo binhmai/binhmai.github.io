@@ -518,6 +518,17 @@ function setupGlobalEvents() {
     });
   });
 
+  // Smooth scroll to top for brand & "Back to top" links
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   // Copy email
   document.getElementById("copy-email-btn").addEventListener("click", () => {
     const email = state.profile ? state.profile.email : "binh.mai@pitt.edu";
