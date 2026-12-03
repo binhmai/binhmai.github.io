@@ -47,7 +47,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEP0395GWZ"></script>
   <script>
@@ -141,20 +141,29 @@
     <!-- Research & Experience -->
     <section class="section" id="research">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Research Program</span>
-            <h2 class="section-title">Research Directions &amp; Background</h2>
-          </div>
-        </div>
-
         <div class="research-layout">
-          <div class="research-cards-grid" id="research-cards"></div>
+          <div class="research-col">
+            <div class="section-header col-header">
+              <div>
+                <span class="section-kicker">Research Program</span>
+                <h2 class="section-title">Research Directions</h2>
+              </div>
+            </div>
+            <div class="research-cards-grid" id="research-cards"></div>
+          </div>
 
-          <aside class="timeline-card" aria-label="Education and professional experience">
-            <h3 class="card-heading">Education &amp; Experience</h3>
-            <ol class="timeline" id="experience-timeline"></ol>
-          </aside>
+          <div class="background-col" id="background">
+            <div class="section-header col-header">
+              <div>
+                <span class="section-kicker">Career</span>
+                <h2 class="section-title">Background</h2>
+              </div>
+            </div>
+            <aside class="timeline-card" aria-label="Education and professional experience">
+              <h3 class="card-heading">Education &amp; Experience</h3>
+              <ol class="timeline" id="experience-timeline"></ol>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
