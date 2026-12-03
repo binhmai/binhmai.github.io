@@ -1,0 +1,2733 @@
+{
+  "meta": {
+    "total": 102,
+    "year_min": 2010,
+    "year_max": 2026,
+    "categories": [
+      {
+        "name": "Homogeneous Catalysis",
+        "count": 64
+      },
+      {
+        "name": "Biocatalysis",
+        "count": 14
+      },
+      {
+        "name": "Machine Learning",
+        "count": 3
+      },
+      {
+        "name": "Biosimulations & Drug Design",
+        "count": 14
+      },
+      {
+        "name": "Solid State Chemistry",
+        "count": 7
+      }
+    ]
+  },
+  "featured_covers": [
+    {
+      "id": "cover-1",
+      "filename": "covers/cover-1-jacs-2022.jpg",
+      "journal": "J. Am. Chem. Soc.",
+      "issue": "2022, 144 (25)",
+      "title": "P411-Catalyzed Enantioselective C(sp³)–H Amination",
+      "url": "https://pubs.acs.org/toc/jacsat/144/25",
+      "pub_num": 55,
+      "src": "assets/images/covers/cover-1-jacs-2022.jpg"
+    },
+    {
+      "id": "cover-3",
+      "filename": "covers/cover-3-chemeurj-2020.jpg",
+      "journal": "Chem. Eur. J.",
+      "issue": "2020, 26 (47)",
+      "title": "Hetero Mn–K Dinuclear Esterification of Tertiary Amides",
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.202002797",
+      "pub_num": 30,
+      "src": "assets/images/covers/cover-3-chemeurj-2020.jpg"
+    }
+  ],
+  "publications": [
+    {
+      "num": 102,
+      "year": 2026,
+      "authors": "Liu-Peng Zhao, Binh Khanh Mai, Rui Guo, Lei Cheng, Huichong Liu, Ken Lin, Yunlong Zhao, Peng Liu*, and Yang Yang*",
+      "title": "Multicatalytic Cooperativity Enables Divergent Photobiocatalytic C–C Couplings for Scaffold Diversification",
+      "journal": "Nat. Catal.",
+      "citation_details": "9, 1255-1267.",
+      "full_citation": "Nat. Catal., 2026, 9, 1255-1267.",
+      "doi": "10.1038/s41929-026-01629-1",
+      "url": "https://doi.org/10.1038/s41929-026-01629-1",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/LK8qKrVmzkUa"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-102-cover.jpg",
+          "url": "https://www.nature.com/natcatal/volumes/9/issues/11"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-102-toc.jpg",
+          "url": "https://doi.org/10.1038/s41929-026-01629-1"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 101,
+      "year": 2026,
+      "authors": "Liu-Peng Zhao§, Rui Guo§, Binh Khanh Mai§, Heyu Chen, Peng Liu*, and Yang Yang*",
+      "title": "Influence of Primary Coordination Sphere on Anion Rebound Selectivity in Nonheme Fe Enzyme-Catalyzed C(sp3)–H Functionalization: A Comparative Experimental and Computational Study of EgtB and ACCO",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 31063-31078.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 31063-31078.",
+      "doi": null,
+      "url": "https://pubs.acs.org/jacsat/article/148/29/31063/5237495/Influence-of-Primary-Coordination-Sphere-on-Anion",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-101-cover.jpg",
+          "url": "https://pubs.acs.org/jacsat/issue/148/29"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-101-toc.jpg",
+          "url": "https://pubs.acs.org/jacsat/article/148/29/31063/5237495/Influence-of-Primary-Coordination-Sphere-on-Anion"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 100,
+      "year": 2026,
+      "authors": "Huanan Wang, Binh Khanh Mai, Chongtao Li, Xiao-Wang Chen, Rachel Weiss, Bryan Kudisch, Peng Liu*, and Yang Yang*",
+      "title": "Stereoselective Photometallobiocatalytic Cross-Coupling of Organoboron Reagents and Diazo Compounds via an Outer-Sphere Mechanism",
+      "journal": "Nat. Catal.",
+      "citation_details": "9, 530-541.",
+      "full_citation": "Nat. Catal., 2026, 9, 530-541.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41929-026-01532-9",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-100-cover.jpg",
+          "url": "https://www.nature.com/natcatal/volumes/9/issues/5"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-100-toc.jpg",
+          "url": "https://www.nature.com/articles/s41929-026-01532-9#Sec13"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 99,
+      "year": 2026,
+      "authors": "Shenghua Yang, Alena M. Vasquez, Binh Khanh Mai, Turki M. Alturaifi, Yiyao Hu, Yinan Gao, Shijin Sun, Jillian E. Smith, Jake B. Bailey, Milan Gembicky, John A. Gurak, Jr., Candice J. Joe, Michael A. Schmidt, Peng Liu*, and Keary M. Engle*",
+      "title": "Enantioselective Anti-Michael Hydroarylation of Unsaturated Carbonyl Compounds",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 40847-40858.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 40847-40858.",
+      "doi": "10.1021/jacs.6c13458",
+      "url": "https://doi.org/10.1021/jacs.6c13458",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 98,
+      "year": 2026,
+      "authors": "Xiao-Wang Chen, Oluwatosin Maryam Adeyemo, Heyu Chen, Hongda Chen, Ngoc Nguyen, Joseph Palazzo, Liu-Peng Zhao, Ken Lin, Binh Khanh Mai, Peng Liu, Shiliang Tian, Yang Yang*",
+      "title": "A Binuclear Copper Enzyme Platform for Enantioconvergent Radical (Pseudo)Halogenation",
+      "journal": "Nat. Chem.",
+      "citation_details": "18, 2059–2069.",
+      "full_citation": "Nat. Chem., 2026, 18, 2059–2069.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41557-026-02292-6",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 97,
+      "year": 2026,
+      "authors": "Yi-Lun Li, Dong-Chen Ouyang, Binh Khanh Mai, and Scott E. Denmark*",
+      "title": "Chiral Disulfonimide-Catalyzed Atroposelective Iodination of (Hetero)arylamines: Generalizing the Brønsted Base Catalysis Strategy",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "e7073485.",
+      "full_citation": "Angew. Chem. Int. Ed., 2026, e7073485.",
+      "doi": "10.1002/anie.7073485",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7073485",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 96,
+      "year": 2026,
+      "authors": "Cang-Xin Zheng, Binh Khanh Mai, Riley Y. Way, Peng Liu*, and Yang Yang*",
+      "title": "Diastereo- and Enantioselective Photobiocatalytic α-Alkylation of α-Heteroaryl Amines Enabled by Pyridoxal Photochemistry",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 40847-40858.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 40847-40858.",
+      "doi": "10.1021/jacs.6c08663",
+      "url": "https://doi.org/10.1021/jacs.6c08663",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 95,
+      "year": 2026,
+      "authors": "Huanan Wang, Binh Khanh Mai, Xingjie Zhang, Chongtao Li, Peng Liu*, and Yang Yang*",
+      "title": "Photometallobiocatalytic Asymmetric Radical-Mediated Cross-Coupling of Organotrifluoroborate Salts and Pyridotriazoles",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "65, e7251439.",
+      "full_citation": "Angew. Chem. Int. Ed., 2026, 65, e7251439.",
+      "doi": "10.1002/anie.7251439",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7251439",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 94,
+      "year": 2026,
+      "authors": "Sujlesh Sharma, Tuan Hoang Ho, Ruoming Tian, Thanh Nghi Pham, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Dual-State Emissions of Dihydroquinoxaline Derivatives",
+      "journal": "Mater. Chem. Front.",
+      "citation_details": "10, 3011-3021.",
+      "full_citation": "Mater. Chem. Front., 2026, 10, 3011-3021.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/qm/article/10/17/3011/1274482/Dual-state-emissions-of-dihydroquinoxaline",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 93,
+      "year": 2026,
+      "authors": "Dario Lasch, Tuong Anh To, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Olefination of Carbonyl Compounds in Ionic Liquids",
+      "journal": "Org. Lett.",
+      "citation_details": "28, 8364-8368.",
+      "full_citation": "Org. Lett., 2026, 28, 8364-8368.",
+      "doi": "10.1021/acs.orglett.6c02009",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.orglett.6c02009",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 92,
+      "year": 2026,
+      "authors": "Samantha L. Barlock, Alexander S. Shved, Kayla D. Landers, Binh Khanh Mai, Shogo Fujiki, Peter C. Ryffel, Wai Yam Lo, Andrew G. Feng, Nicholas W. Wade, Lingyang Zhu, Viet D. Nguyen, David A. Petrone*, Scott E. Denmark*, and David Sarlah*",
+      "title": "Stereodivergent Construction of trans-Decalin-Based Terpenoids",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 13391-13403.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 13391-13403.",
+      "doi": "10.1021/jacs.6c01881",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.6c01881",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 91,
+      "year": 2026,
+      "authors": "James A. Law, Binh Khanh Mai, Hsuan-Min Hung, Tobianna Hendon, Yuyang Dong, Yu Zhang, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Enantioselective Copper-Catalyzed Synthesis of Hydroxylamines via Hydrofunctionalization of Alkenes using Nitroalkanes",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 11431-11437.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 11431-11437.",
+      "doi": "10.1021/jacs.5c20561",
+      "url": "https://pubs.acs.org/doi/full/10.1021/jacs.5c20561",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 90,
+      "year": 2026,
+      "authors": "Karnjit S. Parmar, Seth Bawel, Mihai V. Popescu, Binh Khanh Mai, Jacob C. Timmerman, Bilal Altundas, Robert S. Paton*, and Scott E. Denmark*",
+      "title": "The Atroposelective Iodination of 2-Amino-6-arylpyridines Catalyzed by Chiral Disulfonimides Actually Proceeds via Brønsted Base Catalysis: A Combined Experimental, Computational, and Machine-Learning Study",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "148, 2175-2190.",
+      "full_citation": "J. Am. Chem. Soc., 2026, 148, 2175-2190.",
+      "doi": "10.1021/jacs.5c10238",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.5c10238",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Machine Learning"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 89,
+      "year": 2026,
+      "authors": "Chen Zhang, Jun Zhou, Binh Khanh Mai, Zijun Qin, James Finnigan, Samantha Gittings, Peng Liu*, and Yang Yang*",
+      "title": "A Pyridoxal Radical Carboligase and Imine Reductase Photobiocatalytic Cascade for Stereoselective Synthesis of Unnatural Prolines",
+      "journal": "Nat. Chem.",
+      "citation_details": "18, 101-108.",
+      "full_citation": "Nat. Chem., 2026, 18, 101-108.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41557-025-01937-2",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-089-cover.jpg",
+          "url": "https://www.nature.com/nchem/volumes/18/issues/1"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-089-toc.jpg",
+          "url": "https://www.nature.com/articles/s41557-025-01937-2"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 88,
+      "year": 2025,
+      "authors": "Cheng Yang, Christopher J. Huck, Yaroslav D. Boyko, Shang Ning, Uroš Vezonik, Alexander S. Shved, Scott E. Denmark, Binh Khanh Mai*, and David Sarlah*",
+      "title": "Stereodivergent Synthesis of Perhydrobenz[e]indene Terpenoids",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "147, 24847-24856.",
+      "full_citation": "J. Am. Chem. Soc., 2025, 147, 24847-24856.",
+      "doi": "10.1021/jacs.5c07068",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.5c07068",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-088-cover.jpg",
+          "url": "https://pubs.acs.org/jacsat/issue/147/28"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-088-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.5c07068"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 87,
+      "year": 2026,
+      "authors": "Ken Lin, Liu-Peng Zhao, Shengchun Wang, Huichong Liu, Yu Zhang, Binh Khanh Mai, Peng Liu*, and Yang Yang*",
+      "title": "Nonheme Fe Enzyme-Catalyzed Enantiodivergent Nitrogen Migration: Directed Evolution and Computational Study of Isopenicillin N Synthases for Biocatalytic Synthesis of Arylglycines",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "e24718.",
+      "full_citation": "Angew. Chem. Int. Ed. 2026, e24718.",
+      "doi": "10.1002/anie.202524718",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202524718",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 86,
+      "year": 2025,
+      "authors": "Liu-Peng Zhao, Huichong Liu, Binh Khanh Mai, Yu Zhang, Lida Cheng, Peng Liu*, and Yang Yang*",
+      "title": "Nonheme Fe 1,3-Nitrogen Migratases for Asymmetric Noncanonical Amino Acid Synthesis",
+      "journal": "Nat. Chem. Biol.",
+      "citation_details": "21, 1773-1782.",
+      "full_citation": "Nat. Chem. Biol., 2025, 21, 1773-1782.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41589-025-01953-w",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/evi4v"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-086-cover.jpg",
+          "url": "https://www.nature.com/nchembio/volumes/21/issues/11"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-086-toc.jpg",
+          "url": "https://www.nature.com/articles/s41589-025-01953-w"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 85,
+      "year": 2025,
+      "authors": "Feng Zhong, Renhe Li, Binh Khanh Mai, Peng Liu*, and Gregory C. Fu*",
+      "title": "Photoinduced Copper-Catalysed Deracemization of Alkyl Halides",
+      "journal": "Nature",
+      "citation_details": "640, 107-113.",
+      "full_citation": "Nature, 2025, 640, 107-113.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41586-025-08784-8",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/ef9Mn"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-085-cover.jpg",
+          "url": "https://www.nature.com/nature/volumes/640/issues/8057"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-085-toc.jpg",
+          "url": "https://www.nature.com/articles/s41586-025-08784-8"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 84,
+      "year": 2025,
+      "authors": "Han-Jun Ai, Binh Khanh Mai, Cecilia Liu, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Development of a Ligand for Cu-Catalyzed Amination of Base-Sensitive (Hetero)aryl Chlorides",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "147, 38275-38282.",
+      "full_citation": "J. Am. Chem. Soc., 2025, 147, 38275-38282.",
+      "doi": "10.1021/jacs.5c10910",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.5c10910",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 83,
+      "year": 2025,
+      "authors": "Zeng Rong Wong, Binh Khanh Mai, Willi R. Berg, Alexander Kvitsinski, Thor L. F. Correia, Yu Zhang, Peng Liu*, and F. Dean Toste*",
+      "title": "Reactions of Difluorocarbene with Organogold(I) Complexes: Synthesis of Gem-Difluoromethylene Organometallics via Difluorocarbene Insertion and Cycloaddition Reactions",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "64, e202511941.",
+      "full_citation": "Angew. Chem. Int. Ed., 2025, 64, e202511941.",
+      "doi": "10.1002/anie.202511941",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202511941",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 82,
+      "year": 2025,
+      "authors": "Subhash Garhwal, Dennis A. Kutateladze, Binh Khanh Mai, Yuyang Dong, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Copper Hydride-Catalyzed Net Hydroformylation of Unactivated Terminal Olefins",
+      "journal": "Org. Lett.",
+      "citation_details": "27, 8747-8751.",
+      "full_citation": "Org. Lett., 2025, 27, 8747-8751.",
+      "doi": "10.1021/acs.orglett.5c02708",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.orglett.5c02708",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 81,
+      "year": 2025,
+      "authors": "Turki M. Alturaifi, Kristin Shimabukuro, Jack C. Sharland, Binh Khanh Mai, Evan A. Weingarten, Mithun C. Madhusudhanan, Djamaladdin G. Musaev*, Peng Liu*, and Huw M. L. Davies*",
+      "title": "Hexafluoroisopropanol Solvent Effects on Enantioselectivity of Dirhodium Tetracarboxylate-Catalyzed Cyclopropanation",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "147, 14694-14704.",
+      "full_citation": "J. Am. Chem. Soc., 2025, 147, 14694-14704.",
+      "doi": "10.1021/jacs.5c03007",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.5c03007",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 80,
+      "year": 2025,
+      "authors": "Tyler D. Casselman, Mithun Madhusudhanan, Binh Khanh Mai, Peng Liu*, and Brian M. Stoltz*",
+      "title": "Potassium tert-Butoxide Mediated Stereoselective/Direct Mannich Reaction of α-Substituted-γ-Lactams with in situ Generated Aryl N-Silyl Imines",
+      "journal": "Chem. Sci.",
+      "citation_details": "16, 9863-9871.",
+      "full_citation": "Chem. Sci., 2025, 16, 9863-9871.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2025/sc/d4sc06391k",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 79,
+      "year": 2025,
+      "authors": "Nhan Nu Hong Ton, Binh Khanh Mai, Thomas Fallon, and Thanh Vinh Nguyen*",
+      "title": "Rapid Access to Conjugated Z,Z,Z-Trienes",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "64, e202502713.",
+      "full_citation": "Angew. Chem. Int. Ed., 2025, 64, e202502713.",
+      "doi": "10.1002/anie.202502713",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202502713",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 78,
+      "year": 2025,
+      "authors": "Hui Pan, Qing An, Binh Khanh Mai, Yuegang Chen, Peng Liu*, and Zhiwei Zuo*",
+      "title": "Iron-Catalyzed Aerobic Carbonylation of Methane via Ligand-to-Metal Charge Transfer Excitation",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "147, 1440-1447.",
+      "full_citation": "J. Am. Chem. Soc., 2025, 147, 1440-1447.",
+      "doi": "10.1021/jacs.4c16449",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.4c16449",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 77,
+      "year": 2024,
+      "authors": "Qinghe Liu§, Can Qin§, Jing Wan§, Binh Khanh Mai§, Xin Zhi Sui, Haruki Kobayashi, Hossein Zahedian, Peng Liu*, and Amir H. Hoveyda*",
+      "title": "Synthesis of Z-gem-Cl,CF3-Substituted Alkenes by Stereoselective Cross-Metathesis and the Role of Disubstituted Mo Alkylidenes",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "146, 22485-22497.",
+      "full_citation": "J. Am. Chem. Soc., 2024, 146, 22485-22497.",
+      "doi": "10.1021/jacs.4c06071",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.4c06071",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-077-cover.jpg",
+          "url": "https://pubs.acs.org/toc/jacsat/146/32"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-077-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.4c06071"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 76,
+      "year": 2024,
+      "authors": "Shawn Ng, Casey Howshall, Thanh Nhat Ho, Binh Khanh Mai, Yuebiao Zhou, Can Qin, Kai Ze Tee, Peng Liu*, Filippo Romiti*, and Amir H. Hoveyda*",
+      "title": "Catalytic Prenyl Conjugate Additions for Synthesis of Enantiomerically Enriched PPAPs",
+      "journal": "Science",
+      "citation_details": "386, 167-175.",
+      "full_citation": "Science, 2024, 386, 167-175.",
+      "doi": "10.1126/science.adr8612",
+      "url": "https://www.science.org/doi/abs/10.1126/science.adr8612",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-076-cover.jpg",
+          "url": "https://www.science.org/toc/science/386/6718"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-076-toc.jpg",
+          "url": "https://www.science.org/doi/10.1126/science.adr8612"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 75,
+      "year": 2024,
+      "authors": "Tuan Hoang Ho, Binh Khanh Mai, Tuong Anh To, and Thanh Vinh Nguyen*",
+      "title": "A 1,2-Aryl Migration Reaction in Visible-Light-Mediated Synthesis of Quinoxaline Derivatives: Mechanistic Studies",
+      "journal": "Org. Lett.",
+      "citation_details": "26, 8842-8847.",
+      "full_citation": "Org. Lett., 2024, 26, 8842-8847.",
+      "doi": "10.1021/acs.orglett.4c03293",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.orglett.4c03293",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 74,
+      "year": 2024,
+      "authors": "Domenic P. Pace, Reece D. Crocker, William J. Kendrick, Bolong Zhang, Wallace W. H. Wong, Binh Khanh Mai*, Timothy W. Schmidt, and Thanh Vinh Nguyen*",
+      "title": "Development of a Novel Solid State Organic Fluorophore: Excited-State Aromatization-Induced Structural Planarization",
+      "journal": "Adv. Optical Mater.",
+      "citation_details": "12, 2401523.",
+      "full_citation": "Adv. Optical Mater., 2024, 12, 2401523.",
+      "doi": "10.1002/adom.202401523",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/adom.202401523",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 73,
+      "year": 2024,
+      "authors": "Banruo Huang, Binh Khanh Mai, Ulrike Warzok, Peng Liu*, and F. Dean Toste*",
+      "title": "On the Gold(I)-Catalyzed Enantioselective Addition of Indole to Diphenylallene via Anion-Binding Catalysis",
+      "journal": "Tetrahedron Lett.",
+      "citation_details": "149, 155247.",
+      "full_citation": "Tetrahedron Lett., 2024, 149, 155247.",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0040403924003423",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 72,
+      "year": 2024,
+      "authors": "Ankita Boruah, Bishal Boro, Ratul Paul, Chia-Che Chang, Srayee Mandal, Abhijit Shrotri, Chih-Wen Pao, Binh Khanh Mai*, and John Mondal*",
+      "title": "Site-Selective Zn-Metalation in Poly-Triphenyl Amine-Based Porous Organic Polymer for Solid–Gas Phase CO2 Photoreduction",
+      "journal": "ACS Appl. Mater. Interfaces",
+      "citation_details": "16, 34437-34449.",
+      "full_citation": "ACS Appl. Mater. Interfaces, 2024, 16, 34437-34449.",
+      "doi": "10.1021/acsami.4c06198",
+      "url": "https://pubs.acs.org/doi/full/10.1021/acsami.4c06198",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 71,
+      "year": 2024,
+      "authors": "Subhash Garhwal, Yuyang Dong, Binh Khanh Mai, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "CuH-Catalyzed Regio- and Enantioselective Formal Hydroformylation of Vinyl Arenes",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "146, 13733-13740.",
+      "full_citation": "J. Am. Chem. Soc., 2024, 146, 13733-13740.",
+      "doi": "10.1021/jacs.4c04287",
+      "url": "https://pubs.acs.org/doi/full/10.1021/jacs.4c04287",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 70,
+      "year": 2024,
+      "authors": "Kerr Ding, Michael Chin, Yunlong Zhao, Binh Khanh Mai, Wei Huang, Huanan Wang, Peng Liu*, Yang Yang*, and Yunan Luo*",
+      "title": "Machine Learning-Guided Co-Optimization of Fitness and Diversity Facilitates Combinatorial Library Design in Enzyme Engineering",
+      "journal": "Nat. Commun.",
+      "citation_details": "15, 6392.",
+      "full_citation": "Nat. Commun., 2024, 15, 6392.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41467-024-50698-y",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Machine Learning"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 69,
+      "year": 2024,
+      "authors": "Tian-Ci Wang, Binh Khanh Mai, Zheng Zhang, Zhiyu Bo, Jiedong Li, Peng Liu*, and Yang Yang*",
+      "title": "Stereoselective Amino Acid Synthesis by Photobiocatalytic Oxidative Coupling",
+      "journal": "Nature",
+      "citation_details": "629, 98-104.",
+      "full_citation": "Nature, 2024, 629, 98-104.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41586-024-07284-5",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-069-cover.jpg",
+          "url": "https://www.nature.com/nature/volumes/629/issues/8010"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-069-toc.jpg",
+          "url": "https://www.nature.com/articles/s41586-024-07284-5"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 68,
+      "year": 2024,
+      "authors": "Liu-Peng Zhao, Binh Khanh Mai, Lida Cheng, Fangqiu Gao, Yunlong Zhao, Rui Guo, Hao Wu, Yongda Zhang, Peng Liu*, and Yang Yang*",
+      "title": "Biocatalytic Enantioselective C(sp3)–H Fluorination Enabled by Directed Evolution of Nonheme Fe Enzymes",
+      "journal": "Nat. Synth.",
+      "citation_details": "3, 967-975.",
+      "full_citation": "Nat. Synth., 2024, 3, 967-975.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s44160-024-00536-2",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/dFQLZ"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-068-cover.jpg",
+          "url": "https://www.nature.com/natsynth/volumes/3/issues/8"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-068-toc.jpg",
+          "url": "https://www.nature.com/articles/s44160-024-00536-2"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 67,
+      "year": 2024,
+      "authors": "Tuong Anh To, Nhu Thi Ai Phan, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Controlling Regioselectivity of the Bromolactonization Reaction in HFIP",
+      "journal": "Chem. Sci.",
+      "citation_details": "15, 7187-7197.",
+      "full_citation": "Chem. Sci., 2024, 15, 7187-7197.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d4sc01503g",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-067-cover.jpg",
+          "url": "https://pubs.rsc.org/sc/issue/15/19"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-067-toc.jpg",
+          "url": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d4sc01503g"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 66,
+      "year": 2024,
+      "authors": "Shuyun Ju, Dian Li, Binh Khanh Mai, Xin Liu, Alec Vallota-Eastman, Jianping Wu, David L. Valentine, Peng Liu*, and Yang Yang*",
+      "title": "Stereodivergent Photobiocatalytic Radical Cyclization through the Repurposing and Directed Evolution of Fatty Acid Photodecarboxylases",
+      "journal": "Nat. Chem.",
+      "citation_details": "16, 1339-1347.",
+      "full_citation": "Nat. Chem., 2024, 16, 1339-1347.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41557-024-01494-0",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/dE0vC"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-066-cover.jpg",
+          "url": "https://www.nature.com/nchem/volumes/16/issues/8"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-066-toc.jpg",
+          "url": "https://www.nature.com/articles/s41557-024-01494-0"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 65,
+      "year": 2024,
+      "authors": "Ratul Paul, Ankita Boruah, Risov Das, Subhajit Chakraborty, Kapil Chahal, Dhruba Jyoti Deka, Sebastian C. Peter, Binh Khanh Mai*, and John Mondal*",
+      "title": "Pyrolysis Free Out-of-Plane Co-Single Atomic Sites in Porous Organic Photopolymer Stimulates Solar-Powered CO2 Fixation",
+      "journal": "Small",
+      "citation_details": "20, 2305307.",
+      "full_citation": "Small, 2024, 20, 2305307.",
+      "doi": "10.1002/smll.202305307",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202305307",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 64,
+      "year": 2024,
+      "authors": "Youming Huang, Xinghan Li, Binh Khanh Mai, Emily J. Tonogai, Amanda J. Smith, Paul J. Hergenrother, Peng Liu*, and Amir H. Hoveyda*",
+      "title": "A Catalytic Process Enables Efficient and Programmable Access to Precisely Altered Indole Alkaloid Scaffolds",
+      "journal": "Nat. Chem.",
+      "citation_details": "16, 1003-1014.",
+      "full_citation": "Nat. Chem., 2024, 16, 1003-1014.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41557-024-01455-7",
+      "extra_links": [
+        {
+          "label": "SharedIt link",
+          "url": "https://rdcu.be/dyZ1K"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-064-cover.jpg",
+          "url": "https://www.nature.com/nchem/volumes/16/issues/6"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-064-toc.jpg",
+          "url": "https://www.nature.com/articles/s41557-024-01455-7"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 63,
+      "year": 2023,
+      "authors": "Lei Cheng, Dian Li, Binh Khanh Mai, Zhiyu Bo, Lida Cheng, Peng Liu*, and Yang Yang*",
+      "title": "Stereoselective Amino Acid Synthesis by Synergistic Photoredox-Pyridoxal Radical Biocatalysis",
+      "journal": "Science",
+      "citation_details": "381, 444-451.",
+      "full_citation": "Science, 2023, 381, 444-451.",
+      "doi": "10.1126/science.adg2420",
+      "url": "https://www.science.org/doi/10.1126/science.adg2420",
+      "extra_links": [],
+      "highlights": [
+        {
+          "source": "PittWire",
+          "url": "https://www.pitt.edu/pittwire/features-articles/liu-chemistry-proteins-synthesis"
+        },
+        {
+          "source": "C&EN",
+          "url": "https://cen.acs.org/synthesis/biocatalysis/Enzyme-photocatalyst-team-make-nonnatural/101/i25?utm_source=LatestNews&utm_medium=LatestNews&utm_campaign=CENRSS"
+        }
+      ],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-063-cover.jpg",
+          "url": "https://www.science.org/toc/science/381/6656"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-063-toc.jpg",
+          "url": "https://www.science.org/doi/10.1126/science.adg2420"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 62,
+      "year": 2023,
+      "authors": "Son H. Doan, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Moisture-Assisted Hydroboration of Nitriles and Conversion Thereof to N-Heterocyles and N-Containing Derivatives",
+      "journal": "Org. Lett.",
+      "citation_details": "25, 8981-8986.",
+      "full_citation": "Org. Lett., 2023, 25, 8981-8986.",
+      "doi": "10.1021/acs.orglett.3c03533",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.orglett.3c03533",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 61,
+      "year": 2023,
+      "authors": "Dennis A. Kutateladze, Binh Khanh Mai, Yuyang Dong, Yu Zhang, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Stereoselective Synthesis of Trisubstituted Alkenes via Copper Hydride-Catalyzed Alkyne Hydroalkylation",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "145, 17557-17563.",
+      "full_citation": "J. Am. Chem. Soc., 2023, 145, 17557-17563.",
+      "doi": "10.1021/jacs.3c06479",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.3c06479",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 60,
+      "year": 2023,
+      "authors": "Son H. Doan, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "A Universal Organocatalyst for Selective Mono-, Di-, and Triboration of Terminal Alkynes",
+      "journal": "ACS Catal.",
+      "citation_details": "13, 8099-8105.",
+      "full_citation": "ACS Catal., 2023, 13, 8099-8105.",
+      "doi": "10.1021/acscatal.3c01435",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.3c01435",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-060-cover.jpg",
+          "url": "https://pubs.acs.org/toc/accacs/13/12"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-060-toc.jpg",
+          "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.3c01435"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 59,
+      "year": 2023,
+      "authors": "Bishal Boro, Ratul Paul, Hui Ling Tan, Quang Thang Trinh, Jabor Rabeah, Chia-Che Chang, Chih-Wen Pao, Wen Liu, Nam-Trung Nguyen, Binh Khanh Mai*, and John Mondal*",
+      "title": "Experimental Validation and Computational Predictions Join Forces to Map Catalytic C–H Activation in Ferrocene Metalated Porous Organic Polymers",
+      "journal": "ACS Appl. Mater. Interfaces",
+      "citation_details": "15, 21027-21039.",
+      "full_citation": "ACS Appl. Mater. Interfaces, 2023, 15, 21027-21039.",
+      "doi": "10.1021/acsami.3c01393",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.3c01393",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 58,
+      "year": 2023,
+      "authors": "Seifallah Abid, Kevin P. Quirion, Yi Yang, Renhe Tang, Binh Khanh Mai, Peng Liu*, and Anis Tlili*",
+      "title": "Photochemically Driven Nickel-Catalyzed Carboxylative C–N Coupling: Scope and Mechanism",
+      "journal": "Chem. Eur. J.",
+      "citation_details": "29, e202301271.",
+      "full_citation": "Chem. Eur. J., 2023, 29, e202301271.",
+      "doi": "10.1002/chem.202301271",
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.202301271",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 57,
+      "year": 2023,
+      "authors": "Jasnoor S. Mann, Binh Khanh Mai, and Thanh Vinh Nguyen*",
+      "title": "Carbocation-Catalyzed Intramolecular and Intermolecular Carbonyl-Alkyne Metathesis Reactions",
+      "journal": "ACS Catal.",
+      "citation_details": "13, 2696-2701.",
+      "full_citation": "ACS Catal., 2023, 13, 2696-2701.",
+      "doi": "10.1021/acscatal.2c06016",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.2c06016",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 56,
+      "year": 2023,
+      "authors": "Tobias Koengeter, Can Qin, Binh Khanh Mai, Qinghe Liu, Yucheng Mu, Peng Liu*, and Amir H. Hoveyda*",
+      "title": "Catalytic Cross-Metathesis Reactions That Afford E- and Z-Trisubstituted Alkenyl Bromides: Scope, Applications, and Mechanistic Insights",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "145, 3774-3785.",
+      "full_citation": "J. Am. Chem. Soc., 2023, 145, 3774-3785.",
+      "doi": "10.1021/jacs.2c13289",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.2c13289",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 55,
+      "year": 2022,
+      "authors": "Binh Khanh Mai, Natalia M. Neris, Yang Yang*, and Peng Liu*",
+      "title": "C–N Bond Forming Radical Rebound Is the Enantioselectivity-Determining Step in P411-Catalyzed Enantioselective C(sp3)–H Amination: A Combined Computational and Experimental Investigation",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "144, 11215-11225.",
+      "full_citation": "J. Am. Chem. Soc., 2022, 144, 11215-11225.",
+      "doi": "10.1021/jacs.2c02283",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.2c02283",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-055-cover.jpg",
+          "url": "https://pubs.acs.org/toc/jacsat/144/25"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-055-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.2c02283"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 54,
+      "year": 2022,
+      "authors": "Edward Miller§, Binh Khanh Mai§, Jacquelyne A. Read, William C. Bell, Jeffrey S. Derrick, Peng Liu*, and F. Dean Toste*",
+      "title": "A Combined DFT, Energy Decomposition, and Data Analysis Approach Reveals the Relationship between Non-Covalent Interactions and Selectivity in a Flexible DABCOnium/Chiral Anion Catalyst System",
+      "journal": "ACS Catal.",
+      "citation_details": "12, 12369-12385.",
+      "full_citation": "ACS Catal., 2022, 12, 12369-12385.",
+      "doi": "10.1021/acscatal.2c03077",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.2c03077",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Machine Learning"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-054-cover.jpg",
+          "url": "https://pubs.acs.org/toc/accacs/12/19"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-054-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/acscatal.2c03077"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 53,
+      "year": 2022,
+      "authors": "Changmin Xie, Jacob Kim, Binh Khanh Mai, Shixuan Cao, Rong Ye, Xin-Yi Wang, Peng Liu*, and Ohyun Kwon*",
+      "title": "Enantioselective Synthesis of Quaternary Oxindoles: Desymmetrizing Staudinger–Aza-Wittig Reaction Enabled by a Bespoke HypPhos Oxide Catalyst",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "144, 21318-21327.",
+      "full_citation": "J. Am. Chem. Soc., 2022, 144, 21318-21327.",
+      "doi": "10.1021/jacs.2c09421",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.2c09421",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 52,
+      "year": 2022,
+      "authors": "Amit Kumar Simlandy, Warabhorn Rodphon, Turki M. Alturaifi, Binh Khanh Mai, Hui-Qi Ni, John A. Gurak, Jr., Peng Liu*, and Keary M. Engle*",
+      "title": "Catalytic Addition of Nitroalkanes to Unactivated Alkenes via Directed Carbopalladation",
+      "journal": "ACS Catal.",
+      "citation_details": "12, 13755-13762.",
+      "full_citation": "ACS Catal., 2022, 12, 13755-13762.",
+      "doi": "10.1021/acscatal.2c04557",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.2c04557",
+      "extra_links": [],
+      "highlights": [
+        {
+          "source": "ChemistryViews",
+          "url": "https://www.chemistryviews.org/palladium-catalyzed-addition-of-nitroalkanes-to-alkenes/"
+        }
+      ],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 51,
+      "year": 2022,
+      "authors": "Shibo Xu, Juan del Pozo, Filippo Romiti, Yue Fu, Binh Khanh Mai, Ryan J. Morrison, KyungA Lee, Shaowei Hu, Ming Joo Koh, Jaehee Lee, Xinghan Li, Peng Liu*, and Amir H. Hoveyda*",
+      "title": "Diastereo- and Enantioselective Synthesis of Compounds with a Trifluoromethyl- and Fluorosubstituted Carbon Center and Their Unusual Chemistry",
+      "journal": "Nat. Chem.",
+      "citation_details": "14, 1459-1469.",
+      "full_citation": "Nat. Chem., 2022, 14, 1459-1469.",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41557-022-01054-4",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 50,
+      "year": 2022,
+      "authors": "Minh Tuan Ha, Nina Thi Nguyen, Ngoc Huyen Tran, Quoc Viet Ho, Nguyen Thi Son, Van Ha Nguyen, Hien Nguyen, Dang Van Do, Tran Quang Hung*, Binh Khanh Mai*, and Tuan Thanh Dang*",
+      "title": "Cu-Catalyzed Synthesis of Quinolines by Dehydrogenative Reaction of 2-Aminobenzyl Alcohol and Ketones: A Combined Experimental and Computational Study",
+      "journal": "Chem. Asian J.",
+      "citation_details": "17, e202200909.",
+      "full_citation": "Chem. Asian J., 2022, 17, e202200909.",
+      "doi": "10.1002/asia.202200909",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/asia.202200909",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 49,
+      "year": 2022,
+      "authors": "Tuong Anh To, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Towards Homogeneous Brønsted Acid-Catalyzed Intramolecular Carbonyl-Olefin Metathesis Reactions",
+      "journal": "Org. Lett.",
+      "citation_details": "24, 7237-7241.",
+      "full_citation": "Org. Lett., 2022, 24, 7237-7241.",
+      "doi": "10.1021/acs.orglett.2c03099",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.orglett.2c03099",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 48,
+      "year": 2022,
+      "authors": "Son H. Doan, Nhan N. H. Ton, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Organosuperbase Catalyzed 1,1-Diboration of Alkynes",
+      "journal": "ACS Catal.",
+      "citation_details": "12, 12409-12418.",
+      "full_citation": "ACS Catal., 2022, 12, 12409-12418.",
+      "doi": "10.1021/acscatal.2c03901",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.2c03901",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-048-cover.jpg",
+          "url": "https://pubs.acs.org/toc/accacs/12/19"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-048-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/acscatal.2c03901"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 47,
+      "year": 2022,
+      "authors": "Yuyang Dong, Kwangmin Shin, Binh Khanh Mai, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Copper Hydride-Catalyzed Enantioselective Olefin Hydromethylation",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "144, 16303-16309.",
+      "full_citation": "J. Am. Chem. Soc., 2022, 144, 16303-16309.",
+      "doi": "10.1021/jacs.2c07489",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.2c07489",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 46,
+      "year": 2022,
+      "authors": "Demelza J. M. Lyons, An H. Dinh, Nhan N. H. Ton, Reece D. Crocker, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Ring Contraction of Tropylium Ions into Benzenoid Derivatives",
+      "journal": "Org. Lett.",
+      "citation_details": "24, 2520-2525.",
+      "full_citation": "Org. Lett., 2022, 24, 2520-2525.",
+      "doi": "10.1021/acs.orglett.2c00663",
+      "url": "https://pubs.acs.org/doi/full/10.1021/acs.orglett.2c00663",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 45,
+      "year": 2022,
+      "authors": "Yuyang Dong, Alexander W. Schuppe, Binh Khanh Mai, Peng Liu*, and Stephen L. Buchwald*",
+      "title": "Confronting the Challenging Asymmetric Carbonyl 1,2-Addition using Vinyl Heteroarene Pronucleophiles: Ligand-Controlled Regiodivergent Processes through a Dearomatized Allyl-Cu Species",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "144, 5985-5995.",
+      "full_citation": "J. Am. Chem. Soc., 2022, 144, 5985-5995.",
+      "doi": "10.1021/jacs.2c00734",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.2c00734",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 44,
+      "year": 2022,
+      "authors": "Woo-Ok Jung, Binh Khanh Mai, Minjin Yoo, Samuel W. J. Shields, Jason R. Zbieg*, Craig E. Stivala*, Peng Liu*, and Michael J. Krische*",
+      "title": "Kinetic, ESI-CID-MS and Computational Studies of π-Allyliridium C,O-Benzoate-Catalyzed Allylic Amination: Understanding the Effect of Cesium Ion",
+      "journal": "ACS Catal.",
+      "citation_details": "12, 3660-3668.",
+      "full_citation": "ACS Catal., 2022, 12, 3660-3668.",
+      "doi": "10.1021/acscatal.2c00470",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.2c00470",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 43,
+      "year": 2022,
+      "authors": "Son Tung Ngo*, Trung Hai Nguyen, Nguyen Thanh Tung, Van V. Vu, and Binh Khanh Mai",
+      "title": "Characterizing the Ligand-Binding Affinity to SARS-CoV-2 Mpro via Physics- and Knowledge-Based Approaches",
+      "journal": "Phys. Chem. Chem. Phys.",
+      "citation_details": "24, 29266-29278.",
+      "full_citation": "Phys. Chem. Chem. Phys., 2022, 24, 29266-29278.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/Content/ArticleLanding/2022/CP/D2CP04476E",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 42,
+      "year": 2022,
+      "authors": "Son Tung Ngo, Han N. Phan, Cuong X. Luu, Chinh N. Le, Giap T. Ho, Nhung T. C. Ngo, Loan Q. Le, Binh Khanh Mai, Huong T. T. Phung, Hoang-Dung Nguyen, Khanh B. Vu, and Van V. Vu*",
+      "title": "Distal Hydrophobic Loop Modulates the Copper Active Site and Reaction of AA13 Polysaccharide Monooxygenases",
+      "journal": "J. Phys. Chem. B",
+      "citation_details": "126, 7567-7578.",
+      "full_citation": "J. Phys. Chem. B, 2022, 126, 7567-7578.",
+      "doi": "10.1021/acs.jpcb.2c04215",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jpcb.2c04215",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 41,
+      "year": 2022,
+      "authors": "Son Tung Ngo*, Trung Hai Nguyen, Nguyen Thanh Tung, and Binh Khanh Mai*",
+      "title": "Insights into the Binding and Covalent Inhibition Mechanism of PF-07321332 to SARS-CoV2 Mpro",
+      "journal": "RSC Adv.",
+      "citation_details": "12, 3729-3737.",
+      "full_citation": "RSC Adv., 2022, 12, 3729-3737.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2022/RA/D1RA08752E",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 40,
+      "year": 2022,
+      "authors": "T. Ngoc Han Pham, Trung Hai Nguyen, Nguyen Minh Tam, Vu Thien Y, Nhat Truong Pham, Nguyen Truong Huy, Binh Khanh Mai, Nguyen Thanh Tung, Minh Quan Pham, Van V. Vu, and Son Tung Ngo*",
+      "title": "Improving the Accuracy of AutoDock Vina by Changing the Empirical Parameters",
+      "journal": "J. Comput. Chem.",
+      "citation_details": "43, 160-169.",
+      "full_citation": "J. Comput. Chem., 2022, 43, 160-169.",
+      "doi": "10.1002/jcc.26779",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcc.26779",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 39,
+      "year": 2021,
+      "authors": "Reece D. Crocker, Domenic P. Pace, Bolong Zhang, Demelza J. M. Lyons, Mohan Bhadbhade, Wallace W. H. Wong*, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Unusual Alternating Crystallization-Induced Emission Enhancement Behavior in Non-Conjugated ω-Phenylalkyl Tropylium Salts",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "143, 20384-20394.",
+      "full_citation": "J. Am. Chem. Soc., 2021, 143, 20384-20394.",
+      "doi": "10.1021/jacs.1c10038",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.1c10038",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-039-cover.jpg",
+          "url": "https://pubs.acs.org/toc/jacsat/143/48"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-039-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.1c10038"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 38,
+      "year": 2021,
+      "authors": "Thomas J. O’Connor, Binh Khanh Mai, Jordan Nafie, Peng Liu*, and F. Dean Toste*",
+      "title": "Generation of Axially Chiral Fluoroallenes through a Copper-Catalyzed Enantioselective β-Fluoride Elimination",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "143, 13759-13768.",
+      "full_citation": "J. Am. Chem. Soc., 2021, 143, 13759-13768.",
+      "doi": "10.1021/jacs.1c05769",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.1c05769",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 37,
+      "year": 2021,
+      "authors": "Woo-Ok Jung, Binh Khanh Mai, Brian J. Spinello, Zachary J. Dubey, Seung Wook Kim, Craig E. Stivala*, Jason R. Zbieg*, Peng Liu*, and Michael J. Krische*",
+      "title": "Enantioselective Iridium-Catalyzed Allylation of Nitroalkanes: Entry to β-Stereogenic α-Quaternary Primary Amines",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "143, 9343-9349.",
+      "full_citation": "J. Am. Chem. Soc., 2021, 143, 9343-9349.",
+      "doi": "10.1021/jacs.1c05212",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.1c05212",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 36,
+      "year": 2021,
+      "authors": "Nhan N. H. Ton, Binh Khanh Mai*, and Thanh Vinh Nguyen*",
+      "title": "Tropylium-Promoted Hydroboration Reactions: Mechanistic Insights via Experimental and Computational Studies",
+      "journal": "J. Org. Chem.",
+      "citation_details": "86, 9117-9133.",
+      "full_citation": "J. Org. Chem., 2021, 86, 9117-9133.",
+      "doi": "10.1021/acs.joc.1c01208",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.joc.1c01208",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 35,
+      "year": 2021,
+      "authors": "Jun Hyoung Jeon, Tae Rim Oh, Seoyoung Park, Sunghoo Huh, Ji Hyeon Kim, Binh Khanh Mai, Jung Hoon Lee, Se Hyun Kim, and Min Jae Lee*",
+      "title": "The Antipsychotic Drug Clozapine Suppresses the RGS4 Polyubiquitylation and Proteasomal Degradation Mediated by the Arg/N-Degron Pathway",
+      "journal": "Neurotherapeutics",
+      "citation_details": "18, 1768-1782.",
+      "full_citation": "Neurotherapeutics, 2021, 18, 1768-1782.",
+      "doi": null,
+      "url": "https://link.springer.com/article/10.1007%2Fs13311-021-01039-0",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 34,
+      "year": 2020,
+      "authors": "Demelza J. M. Lyons, Claire Empel, Domenic P. Pace, An H. Dinh, Binh Khanh Mai*, Rene M. Koenigs*, and Thanh Vinh Nguyen*",
+      "title": "Tropolonate Salts as Acyl Transfer Catalysts under Thermal and Photochemical Conditions: Reaction Scope and Mechanistic Insights",
+      "journal": "ACS Catal.",
+      "citation_details": "10, 12596-12606.",
+      "full_citation": "ACS Catal., 2020, 10, 12596-12606.",
+      "doi": "10.1021/acscatal.0c03702",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.0c03702",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 33,
+      "year": 2020,
+      "authors": "Xin Wang§, Zi-Qi Li§, Binh Khanh Mai§, John A. Gurak, Jr., Jessica E. Xu, Van T. Tran, Zhen Liu, Zhonglin Liu, Kin S. Yang, Rong Xiang, Peng Liu*, and Keary M. Engle*",
+      "title": "Controlling Cyclization Pathways in Palladium(II)-Catalyzed Intramolecular Alkene Hydrofunctionalization via Substrate Directivity",
+      "journal": "Chem. Sci.",
+      "citation_details": "11, 11307-11314.",
+      "full_citation": "Chem. Sci., 2020, 11, 11307-11314.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2020/sc/d0sc03409f",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-033-cover.jpg",
+          "url": "https://pubs.rsc.org/sc/issue/11/41"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-033-toc.jpg",
+          "url": "https://pubs.rsc.org/en/content/articlelanding/2020/sc/d0sc03409f"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 32,
+      "year": 2020,
+      "authors": "Man Li, Amparo Sanz-Marco, Samuel Martinez-Erro, Victor García-Vázquez, Binh Khanh Mai, Jacob Fernández-Gallardo, Fahmi Himo*, and Belén Martín-Matute*",
+      "title": "Unraveling the Mechanism of the Ir(III)-Catalyzed Regiospecific Synthesis of α-Chlorocarbonyl Compounds from Allylic Alcohols",
+      "journal": "Chem. Eur. J.",
+      "citation_details": "26, 14978-14986.",
+      "full_citation": "Chem. Eur. J., 2020, 26, 14978-14986.",
+      "doi": "10.1002/chem.202002845",
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/chem.202002845",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 31,
+      "year": 2020,
+      "authors": "Binh Khanh Mai and Fahmi Himo*",
+      "title": "Mechanisms of Metal-Catalyzed Electrophilic F/CF3/SCF3 Transfer Reactions from Quantum Chemical Calculations",
+      "journal": "Top. Organomet. Chem.",
+      "citation_details": "67, 39-56.",
+      "full_citation": "Top. Organomet. Chem., 2020, 67, 39-56.",
+      "doi": null,
+      "url": "https://link.springer.com/chapter/10.1007%2F3418_2020_45",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": true,
+      "book_note": "in New Directions in the Modeling of Organometallic Reactions",
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-031-cover.jpg",
+          "url": "https://link.springer.com/chapter/10.1007/3418_2020_45"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 30,
+      "year": 2020,
+      "authors": "Takahiro Hirai, Daiki Kato, Binh Khanh Mai, Shoichiro Katayama, Shoko Akiyama, Haruki Nagae, Fahmi Himo*, and Kazushi Mashima*",
+      "title": "Esterification of Tertiary Amides: Remarkable Additive Effects of Potassium Alkoxides for Generating Hetero Manganese‐Potassium Dinuclear Active Species",
+      "journal": "Chem. Eur. J.",
+      "citation_details": "26, 10735-10742. (Hot Paper)",
+      "full_citation": "Chem. Eur. J., 2020, 26, 10735-10742. (Hot Paper)",
+      "doi": "10.1002/chem.202001447",
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/chem.202001447",
+      "extra_links": [
+        {
+          "label": "Front Cover",
+          "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.202002797"
+        },
+        {
+          "label": "Cover Profile",
+          "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.202002798"
+        }
+      ],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": true,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-030-cover.jpg",
+          "url": "https://chemistry-europe.onlinelibrary.wiley.com/toc/15213765/2020/26/47"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-030-toc.jpg",
+          "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/chem.202001447"
+        }
+      ],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 29,
+      "year": 2020,
+      "authors": "Can Zhu, Jie Liu, Binh Khanh Mai, Fahmi Himo*, and Jan-E. Bäckvall*",
+      "title": "Efficient Stereoselective Carbocyclization to cis-1,4-Disubstituted Heterocycles Enabled by Dual Pd/Electron Transfer Mediator (ETM) Catalysis",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "142, 5751-5759.",
+      "full_citation": "J. Am. Chem. Soc., 2020, 142, 5751-5759.",
+      "doi": "10.1021/jacs.9b13700",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.9b13700",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 28,
+      "year": 2019,
+      "authors": "Seung Wook Kim, Cole C. Meyer, Binh Khanh Mai, Peng Liu*, and Michael J. Krische*",
+      "title": "Inversion of Enantioselectivity in Allene Gas versus Allyl Acetate Reductive Aldehyde Allylation Guided by Metal-Centered Stereogenicity: An Experimental and Computational Study",
+      "journal": "ACS Catal.",
+      "citation_details": "9, 9158-9163.",
+      "full_citation": "ACS Catal., 2019, 9, 9158-9163.",
+      "doi": "10.1021/acscatal.9b03695",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.9b03695",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 27,
+      "year": 2019,
+      "authors": "Arnar Guðmundsson, Karl P. J. Gustafson, Binh Khanh Mai, Viola Hobiger, Fahmi Himo*, and Jan-E. Bäckvall*",
+      "title": "Diastereoselective Synthesis of N-Protected 2,3-Dihydropyrroles via Iron-Catalyzed Cycloisomerization of α-Allenic Sulfonamides",
+      "journal": "ACS Catal.",
+      "citation_details": "9, 1733-1737.",
+      "full_citation": "ACS Catal., 2019, 9, 1733-1737.",
+      "doi": "10.1021/acscatal.8b05029",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b05029",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 26,
+      "year": 2019,
+      "authors": "Son Tung Ngo*, Binh Khanh Mai*, Philippe Derreumaux, and Van V. Vu",
+      "title": "Adequate Prediction for Inhibitor Affinity of Aβ40 Protofibril using the Linear Interaction Energy Method",
+      "journal": "RSC Adv.",
+      "citation_details": "9, 12455-12461.",
+      "full_citation": "RSC Adv., 2019, 9, 12455-12461.",
+      "doi": null,
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2019/ra/c9ra01177c",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": true,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 25,
+      "year": 2018,
+      "authors": "Binh Khanh Mai, Kálmán J. Szabó*, and Fahmi Himo*",
+      "title": "Mechanisms of Rh-Catalyzed Oxyamino-Fluorination and Oxyamino-Trifluoromethylthiolation of Diazocarbonyl Compounds with Electrophilic Reagents",
+      "journal": "Org. Lett.",
+      "citation_details": "20, 6646-6649.",
+      "full_citation": "Org. Lett., 2018, 20, 6646-6649.",
+      "doi": "10.1021/acs.orglett.8b02628",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.orglett.8b02628",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 24,
+      "year": 2018,
+      "authors": "Can Zhu, Bin Yang, Binh Khanh Mai, Sara Palazzotto, Youai Qiu, Arnar Guðmundsson, Alexander Ricke, Fahmi Himo*, and Jan-E. Bäckvall*",
+      "title": "Highly Selective Palladium-Catalyzed Hydroborylative Carbocyclization of Bisallenes to Seven-Membered Rings",
+      "journal": "J. Am. Chem. Soc.",
+      "citation_details": "140, 14324-14333.",
+      "full_citation": "J. Am. Chem. Soc., 2018, 140, 14324-14333.",
+      "doi": "10.1021/jacs.8b08708",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.8b08708",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 23,
+      "year": 2018,
+      "authors": "Binh Khanh Mai, Kálmán J. Szabó*, and Fahmi Himo*",
+      "title": "Mechanisms of Rh-Catalyzed Oxyfluorination and Oxytrifluoromethylation of Diazocarbonyl Compounds with Hypervalent Fluoroiodine",
+      "journal": "ACS Catal.",
+      "citation_details": "8, 4483-4492.",
+      "full_citation": "ACS Catal., 2018, 8, 4483-4492.",
+      "doi": "10.1021/acscatal.8b00667",
+      "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b00667",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-023-cover.jpg",
+          "url": "https://pubs.acs.org/toc/accacs/8/5"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-023-toc.jpg",
+          "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b00667"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 22,
+      "year": 2018,
+      "authors": "Arnar Guðmundsson, Karl P. J. Gustafson, Binh Khanh Mai, Bin Yang*, Fahmi Himo*, and Jan-E. Bäckvall*",
+      "title": "Efficient Formation of 2,3-Dihydrofurans via Iron-Catalyzed Cycloisomerization of α-Allenols",
+      "journal": "ACS Catal.",
+      "citation_details": "8, 12-16.",
+      "full_citation": "ACS Catal., 2018, 8, 12-16.",
+      "doi": "10.1021/acscatal.7b03515",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/acscatal.7b03515",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 21,
+      "year": 2018,
+      "authors": "Kai Xu, Adhitya Mangala Putra Moeljadi, Binh Khanh Mai, and Hajime Hirao*",
+      "title": "How Does CO2 React with Styrene Oxide in Co-MOF-74 and Mg-MOF-74? Catalytic Mechanisms Proposed by QM/MM Calculations",
+      "journal": "J. Phys. Chem. C",
+      "citation_details": "122, 503-514.",
+      "full_citation": "J. Phys. Chem. C, 2018, 122, 503-514.",
+      "doi": "10.1021/acs.jpcc.7b09790",
+      "url": "http://pubs.acs.org/doi/10.1021/acs.jpcc.7b09790",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Solid State Chemistry"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 20,
+      "year": 2017,
+      "authors": "Yongho Kim*, Binh Khanh Mai, and Sumin Park",
+      "title": "VTST/MT Studies of the Catalytic Mechanism of C–H Activation by Transition Metal Complexes with [Cu2(μ-O2)], [Fe2(μ-O2)] and Fe(IV)–O Cores Based on DFT Potential Energy Surfaces",
+      "journal": "J. Biol. Inorg. Chem.",
+      "citation_details": "22, 321-338.",
+      "full_citation": "J. Biol. Inorg. Chem., 2017, 22, 321-338.",
+      "doi": "10.1007/s00775-017-1441-8",
+      "url": "http://link.springer.com/article/10.1007/s00775-017-1441-8",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 19,
+      "year": 2016,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "Kinetic Isotope Effects as a Probe for the Protonolysis Mechanism of Alkylmetal Complexes: VTST/MT Calculations Based on DFT Potential Energy Surfaces",
+      "journal": "Inorg. Chem.",
+      "citation_details": "55, 9822-9829.",
+      "full_citation": "Inorg. Chem., 2016, 55, 9822-9829.",
+      "doi": "10.1021/acs.inorgchem.6b01614",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/acs.inorgchem.6b01614",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 18,
+      "year": 2016,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "Is It Fe(III)-Oxyl Radical That Abstracts Hydrogen in the C-H Activation of TauD? A Theoretical Study Based on the DFT Potential Energy Surfaces",
+      "journal": "Inorg. Chem.",
+      "citation_details": "55, 3844-3852.",
+      "full_citation": "Inorg. Chem., 2016, 55, 3844-3852.",
+      "doi": "10.1021/acs.inorgchem.5b02939",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/acs.inorgchem.5b02939",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 17,
+      "year": 2015,
+      "authors": "Yoon Hye Kwon§, Binh Khanh Mai§, Yong-Min Lee, Sunder N. Dhuri, Debasish Mandal, Kyung-Bin Cho*, Yongho Kim*, Sason Shaik*, and Wonwoo Nam*",
+      "title": "Determination of Spin Inversion Probability, H-Tunneling Correction and Regioselectivity in the Two-State Reactivity of Nonheme Iron(IV)–Oxo Complexes",
+      "journal": "J. Phys. Chem. Lett.",
+      "citation_details": "6, 1472-1476.",
+      "full_citation": "J. Phys. Chem. Lett., 2015, 6, 1472-1476.",
+      "doi": "10.1021/acs.jpclett.5b00527",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.5b00527",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-017-cover.jpg",
+          "url": "https://pubs.acs.org/toc/jpclcd/6/8"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-017-toc.jpg",
+          "url": "http://www.google.com/url?q=http%3A%2F%2Fpubs.acs.org%2Fdoi%2Fabs%2F10.1021%2Facs.jpclett.5b00527&sa=D&sntz=1&usg=AOvVaw1MAmUfoa1hOcnyB9xCSINY"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 16,
+      "year": 2015,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "The Kinetic Isotope Effect as a Probe of Spin Crossover in the C–H Activation of Methane by the FeO+ Cation",
+      "journal": "Angew. Chem. Int. Ed.",
+      "citation_details": "54, 3946-3951.",
+      "full_citation": "Angew. Chem. Int. Ed., 2015, 54, 3946-3951.",
+      "doi": "10.1002/anie.201411309",
+      "url": "http://onlinelibrary.wiley.com/doi/10.1002/anie.201411309/abstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-016-cover.jpg",
+          "url": "https://onlinelibrary.wiley.com/toc/15213773/2015/54/13"
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-016-toc.jpg",
+          "url": "http://www.google.com/url?q=http%3A%2F%2Fonlinelibrary.wiley.com%2Fdoi%2F10.1002%2Fanie.201411309%2Fabstract&sa=D&sntz=1&usg=AOvVaw1AYjHn_zLeMAag4lomCIvL"
+        }
+      ],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 15,
+      "year": 2015,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "Long-Range Proton Relay Shows an Inverse Linear Free Energy Relationship Depending on the pKa of the Hydrogen-Bonded Wire",
+      "journal": "RSC Adv.",
+      "citation_details": "5, 2669-2676.",
+      "full_citation": "RSC Adv., 2015, 5, 2669-2676.",
+      "doi": null,
+      "url": "http://pubs.rsc.org/en/content/articlelanding/2015/ra/c4ra15076g#!divAbstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 14,
+      "year": 2015,
+      "authors": "Hua Fang, Binh Khanh Mai, and Yongho Kim*",
+      "title": "Excited-State Multiple Proton Transfer Depending on the Acidity and Basicity of Mediating Alcohols in 7-Azaindole–(ROH)2 (R=H, CH3) Complexes: A Theoretical Study",
+      "journal": "Photochem. Photobiol.",
+      "citation_details": "91, 306-314.",
+      "full_citation": "Photochem. Photobiol., 2015, 91, 306-314.",
+      "doi": "10.1111/php.12417",
+      "url": "http://onlinelibrary.wiley.com/doi/10.1111/php.12417/abstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 13,
+      "year": 2015,
+      "authors": "Son Tung Ngo*, Binh Khanh Mai, Dinh Minh Hiep, and Mai Suan Li*",
+      "title": "Estimation of the Binding Free Energy of AC1NX476 to HIV-1 Protease Wild Type and Mutations Using Free Energy Perturbation Method",
+      "journal": "Chem. Biol. Drug Des.",
+      "citation_details": "86, 546-558.",
+      "full_citation": "Chem. Biol. Drug Des., 2015, 86, 546-558.",
+      "doi": "10.1111/cbdd.12518",
+      "url": "http://onlinelibrary.wiley.com/doi/10.1111/cbdd.12518/abstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 12,
+      "year": 2014,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "Substrate Dependent H/D Kinetic Isotope Effects and the Role of Di(μ-oxo)diiron(IV) Core in Soluble Methane Monooxygenase: A Theoretical Study",
+      "journal": "Chem. Eur. J.",
+      "citation_details": "20, 6532-6541.",
+      "full_citation": "Chem. Eur. J., 2014, 20, 6532-6541.",
+      "doi": "10.1002/chem.201303466",
+      "url": "http://onlinelibrary.wiley.com/doi/10.1002/chem.201303466/abstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 11,
+      "year": 2013,
+      "authors": "Binh Khanh Mai and Yongho Kim*",
+      "title": "Theoretical Studies for Large Tunneling and the Hydrogen-Transfer Mechanism in the C–H Activation of CH3CN by a Di(μ-oxo)diiron(IV) Complex: A Model for Intermediate Q in Soluble Methane Monooxygenase",
+      "journal": "Chem. Eur. J.",
+      "citation_details": "19, 3568-3572.",
+      "full_citation": "Chem. Eur. J., 2013, 19, 3568-3572.",
+      "doi": "10.1002/chem.201204488",
+      "url": "http://onlinelibrary.wiley.com/doi/10.1002/chem.201204488/abstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 10,
+      "year": 2013,
+      "authors": "Binh Khanh Mai, Kisoo Park, My Phu Thi Duong, and Yongho Kim*",
+      "title": "Proton Transfer Dependence on Hydrogen-Bonding of Solvent to the Water Wire: A Theoretical Study",
+      "journal": "J. Phys. Chem. B",
+      "citation_details": "117, 307-315.",
+      "full_citation": "J. Phys. Chem. B, 2013, 117, 307-315.",
+      "doi": "10.1021/jp310724g",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/jp310724g",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 9,
+      "year": 2013,
+      "authors": "Shashi Sriram§, Jung Hoon Lee§, Binh Khanh Mai§, Yanxialei Jiang, Yongho Kim, Young Dong Yoo, Rajkumar Banerjee, Seung-Han Lee, and Min Jae Lee*",
+      "title": "Development and Characterization of Monomeric N-End Rule Inhibitors through In Vitro Model Substrates",
+      "journal": "J. Med. Chem.",
+      "citation_details": "56, 2540-2546.",
+      "full_citation": "J. Med. Chem., 2013, 56, 2540-2546.",
+      "doi": "10.1021/jm400046q",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/jm400046q",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": true,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 8,
+      "year": 2013,
+      "authors": "Yanxialei Jiang, Subrata Kumar Pore, Jung Hoon Lee, Shashi Sriram, Binh Khanh Mai, Dong Hoon Han, Pritha Agarwalla, Adriana Zakrzewska, Yongho Kim, Rajkumar Banerjee, Seung-Han Lee, and Min Jae Lee*",
+      "title": "Characterization of Mammalian N-Degrons and Development of Heterovalent Inhibitors of the N-End Rule Pathway",
+      "journal": "Chem. Sci.",
+      "citation_details": "4, 3339-3346.",
+      "full_citation": "Chem. Sci., 2013, 4, 3339-3346.",
+      "doi": null,
+      "url": "http://pubs.rsc.org/en/content/articlelanding/2013/sc/c3sc51059j#!divAbstract",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 7,
+      "year": 2012,
+      "authors": "Lawrence M. Pratt, Binh Khanh Mai, and B. Ramu Ramachandran*",
+      "title": "Carbenoid Alkene Insertion Reactions of Oxiranyllithiums",
+      "journal": "J. Org. Chem.",
+      "citation_details": "77, 8605-8614.",
+      "full_citation": "J. Org. Chem., 2012, 77, 8605-8614.",
+      "doi": "10.1021/jo301550y",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/jo301550y",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 6,
+      "year": 2012,
+      "authors": "Mai Suan Li* and Binh Khanh Mai",
+      "title": "Steered Molecular Dynamics - Promising Tool for Drug Design",
+      "journal": "Curr. Bioinform.",
+      "citation_details": "7, 342-351.",
+      "full_citation": "Curr. Bioinform., 2012, 7, 342-351.",
+      "doi": null,
+      "url": "http://www.eurekaselect.com/104633/article",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 5,
+      "year": 2011,
+      "authors": "Trang Truc Nguyen, Binh Khanh Mai, and Mai Suan Li*",
+      "title": "Study of Tamiflu Sensitivity to Variants of A/H5N1 Virus Using Different Force Fields",
+      "journal": "J. Chem. Inf. Model.",
+      "citation_details": "51, 2266-2276.",
+      "full_citation": "J. Chem. Inf. Model., 2011, 51, 2266-2276.",
+      "doi": "10.1021/ci2000743",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/ci2000743",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 4,
+      "year": 2011,
+      "authors": "Binh Khanh Mai and Mai Suan Li*",
+      "title": "Neuraminidase Inhibitor R-125489 - A Promising Drug for Treating Influenza Virus: Steered Molecular Dynamics Approach",
+      "journal": "Biochem. Biophys. Res. Commun.",
+      "citation_details": "410, 688-691.",
+      "full_citation": "Biochem. Biophys. Res. Commun., 2011, 410, 688-691.",
+      "doi": null,
+      "url": "http://www.sciencedirect.com/science/article/pii/S0006291X11010151",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 3,
+      "year": 2010,
+      "authors": "Lawrence M. Pratt*, Stewart Voit, Binh Khanh Mai, and BichLien H. Nguyen",
+      "title": "Lithium Cuprate Coupling Reactions: Evaluation of Computational Methods for Determination of the Reaction Mechanisms",
+      "journal": "J. Phys. Chem. A",
+      "citation_details": "114, 5005-5015.",
+      "full_citation": "J. Phys. Chem. A, 2010, 114, 5005-5015.",
+      "doi": "10.1021/jp100076d",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/jp100076d",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Homogeneous Catalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    },
+    {
+      "num": 2,
+      "year": 2010,
+      "authors": "Binh Khanh Mai, Man Hoang Viet, and Mai Suan Li*",
+      "title": "Top Leads for Swine Influenza A/H1N1 Virus Revealed by Steered Molecular Dynamics Approach",
+      "journal": "J. Chem. Inf. Model.",
+      "citation_details": "50, 2236-2247.",
+      "full_citation": "J. Chem. Inf. Model., 2010, 50, 2236-2247.",
+      "doi": "10.1021/ci100346s",
+      "url": "http://pubs.acs.org/doi/abs/10.1021/ci100346s",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": true
+    },
+    {
+      "num": 1,
+      "year": 2010,
+      "authors": "Gali Arad-Haase, Silvia G. Chuartzman, Shlomi Dagan, Reinat Nevo, Maksim Kouza, Binh Khanh Mai, Hung Tien Nguyen, Mai Suan Li*, and Ziv Reich*",
+      "title": "Mechanical Unfolding of Acylphosphatase Studied by Single-Molecule Force Spectroscopy and MD Simulations",
+      "journal": "Biophys. J.",
+      "citation_details": "99, 238-247.",
+      "full_citation": "Biophys. J., 2010, 99, 238-247.",
+      "doi": null,
+      "url": "http://www.sciencedirect.com/science/article/pii/S0006349510004352",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biosimulations & Drug Design"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "images": [],
+      "first_or_cofirst": false
+    }
+  ]
+}

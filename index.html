@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Binh Khanh Mai — Computational Chemistry &amp; Biocatalysis</title>
+  <meta name="description" content="Academic homepage of Dr. Binh Khanh Mai, Research Assistant Professor at the University of Pittsburgh. Computational chemistry, DFT, homogeneous catalysis, biocatalysis, machine learning, and de novo enzyme design." />
+  <meta property="og:title" content="Binh Khanh Mai — Computational Chemistry &amp; Biocatalysis" />
+  <meta property="og:description" content="Research Assistant Professor, Department of Chemistry, University of Pittsburgh. 102 peer-reviewed publications in catalysis, biocatalysis, ML, and biosimulations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://binhmai.github.io/" />
+  <meta property="og:image" content="https://binhmai.github.io/assets/images/profile-headshot.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230d6e63'/><text x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='white'>BM</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Binh Khanh Mai</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#covers">Covers</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards &amp; Press</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#covers">Covers</a>
+      <a href="#publications">Publications</a>
+      <a href="#awards">Awards &amp; Press</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img id="hero-banner-img" src="assets/images/hero-banner.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow" id="hero-affiliation">University of Pittsburgh · Department of Chemistry</div>
+          <h1 class="hero-title">
+            <span id="hero-name">Binh Khanh Mai</span><span class="hero-cred" id="hero-cred">, Ph.D.</span>
+          </h1>
+          <p class="hero-subtitle" id="hero-role">Research Assistant Professor · Computational Catalysis · Data-Driven Catalyst Design</p>
+          <p class="hero-lead" id="hero-overview"></p>
+
+          <div class="hero-actions" id="hero-links"></div>
+        </div>
+
+        <aside class="hero-portrait-card">
+          <div class="portrait-frame">
+            <img id="profile-headshot" src="assets/images/profile-headshot.jpg" alt="Dr. Binh Khanh Mai" width="320" height="320" />
+          </div>
+          <div class="portrait-meta">
+            <div class="portrait-email-row">
+              <a id="contact-email" href="mailto:binh.mai@pitt.edu" class="portrait-email">binh.mai@pitt.edu</a>
+              <button id="copy-email-btn" type="button" class="copy-mini-btn" title="Copy email address" aria-label="Copy email address">Copy</button>
+            </div>
+            <div class="portrait-loc" id="contact-location">Pittsburgh, PA, USA</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Research & Experience -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Research Program</span>
+            <h2 class="section-title">Research Directions &amp; Background</h2>
+          </div>
+          <p class="section-desc">Click any research pillar below to filter publications in that area.</p>
+        </div>
+
+        <div class="research-layout">
+          <div class="research-cards-grid" id="research-cards"></div>
+
+          <aside class="timeline-card" aria-label="Education and professional experience">
+            <h3 class="card-heading">Education &amp; Experience</h3>
+            <ol class="timeline" id="experience-timeline"></ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal Covers Gallery -->
+    <section class="section section-alt" id="covers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Journal Art</span>
+            <h2 class="section-title">Journal Covers</h2>
+          </div>
+          <p class="section-desc">Click any cover to inspect in full resolution or jump to the issue.</p>
+        </div>
+
+        <div class="covers-grid" id="featured-covers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Publications Hub -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Complete Bibliography</span>
+            <h2 class="section-title">Publications</h2>
+          </div>
+          <p class="section-desc">
+            <span class="legend-chip"><strong>*</strong> corresponding author</span>
+            <span class="legend-chip"><strong>§</strong> equal contribution</span>
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="category-bar" id="category-tabs" role="tablist" aria-label="Filter publications by research category"></div>
+
+        <!-- Search & Filter Controls -->
+        <div class="pub-controls">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="pub-search" type="search" placeholder="Search by title, author, journal, year, or DOI…" autocomplete="off" />
+          </div>
+
+          <div class="filter-row">
+            <select id="year-filter" aria-label="Filter by year">
+              <option value="all">All Years</option>
+            </select>
+
+            <button id="toggle-first-author" type="button" class="filter-pill" aria-pressed="false">
+              First/co-first (§)
+            </button>
+            <button id="toggle-corresponding" type="button" class="filter-pill" aria-pressed="false">
+              Corresponding (*)
+            </button>
+            <button id="toggle-group-year" type="button" class="filter-pill is-active" aria-pressed="true">
+              Group by Year
+            </button>
+            <button id="reset-filters" type="button" class="text-btn" hidden>Reset</button>
+          </div>
+        </div>
+
+        <div class="pub-status-bar">
+          <span id="pub-count-readout">Loading publications…</span>
+        </div>
+
+        <div id="publications-list" class="publications-list"></div>
+      </div>
+    </section>
+
+    <!-- Awards & Press Highlights -->
+    <section class="section section-alt" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Recognition</span>
+            <h2 class="section-title">Awards &amp; Media Highlights</h2>
+          </div>
+        </div>
+
+        <div class="awards-press-grid">
+          <div class="panel-card">
+            <h3 class="card-heading">Awards &amp; Prizes</h3>
+            <ul class="awards-list" id="awards-list"></ul>
+          </div>
+
+          <div class="panel-card">
+            <h3 class="card-heading">Research Highlights in the Press</h3>
+            <ul class="press-list" id="press-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Binh Khanh Mai, Ph.D.</div>
+        <div class="footer-sub">Department of Chemistry · University of Pittsburgh · <a href="mailto:binh.mai@pitt.edu">binh.mai@pitt.edu</a></div>
+      </div>
+      <div class="footer-right">
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+        <div class="footer-copy">© <span id="footer-year">2026</span> Binh Khanh Mai · Hosted on GitHub Pages</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Covers & TOC Graphics -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-caption">
+        <div id="lightbox-title" class="lightbox-title"></div>
+        <div id="lightbox-sub" class="lightbox-sub"></div>
+        <a id="lightbox-link" href="#" target="_blank" rel="noopener noreferrer" class="lightbox-ext-link">Open publisher page ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>

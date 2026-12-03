@@ -1,0 +1,88 @@
+{
+  "name": "Binh Khanh Mai",
+  "display_name": "Binh Mai",
+  "credentials": "Ph.D.",
+  "title": "Research Assistant Professor",
+  "department": "Department of Chemistry",
+  "institution": "University of Pittsburgh",
+  "location": "Pittsburgh, PA, USA",
+  "email": "binh.mai@pitt.edu",
+  "headshot": "assets/images/profile-headshot.jpg",
+  "hero_banner": "assets/images/hero-banner.jpg",
+  "tagline": "Computational Catalysis · Data-Driven Catalyst Design",
+  "links": [
+    { "label": "Email", "href": "mailto:binh.mai@pitt.edu", "icon": "mail", "primary": true },
+    { "label": "Google Scholar", "href": "", "icon": "scholar" },
+    { "label": "ORCID", "href": "", "icon": "orcid" },
+    { "label": "CV (PDF)", "href": "", "icon": "cv" }
+  ],
+  "research_overview": "My research leverages state-of-the-art computational methodologies, including density functional theory (DFT), classical and ab initio molecular dynamics (MD), chemoinformatics, and data-driven approaches, to elucidate reaction mechanisms and the fundamental origins of reactivity and selectivity. These insights enable the rational interpretation of experimental results and the model-guided design of efficient catalysts and engineered enzymes. A central goal of my research is to develop predictive, physically interpretable computational and machine learning (ML) models that accelerate discovery in catalysis and chemical biology. My work is highly interdisciplinary and tightly integrated with experimental collaborations to address challenges in chemistry and biochemistry.",
+  "research_directions": [
+    {
+      "title": "Organic & Organometallic Reactivity",
+      "category": "Homogeneous Catalysis",
+      "description": "Theoretical investigations of reactivity, mechanism, and stereoselectivity in organic and transition-metal-catalyzed reactions using DFT and energy decomposition analysis."
+    },
+    {
+      "title": "Computational Catalyst Design & ML",
+      "category": "Machine Learning",
+      "description": "Integrating physically interpretable mechanistic descriptors with supervised and unsupervised ML models to uncover structure–reactivity relationships, predict yields and selectivities, and guide catalyst discovery."
+    },
+    {
+      "title": "Multiscale Enzymatic Simulations",
+      "category": "Biocatalysis",
+      "description": "Multiscale QM/MM and molecular dynamics simulations of enzymatic reaction mechanisms, radical rebound, and stereoselectivity in nonheme iron, heme P411, and photobiocatalytic systems."
+    },
+    {
+      "title": "De Novo Enzyme Design",
+      "category": "Biocatalysis",
+      "description": "Integrated ML/AI frameworks for protein generation, structure prediction, and co-optimization of sequence, structure, and catalytic function (RFdiffusion, AlphaFold, Rosetta, and Chai-1)."
+    },
+    {
+      "title": "Protein Dynamics & Binding Free Energy",
+      "category": "Biosimulations & Drug Design",
+      "description": "Classical and enhanced-sampling molecular dynamics simulations for protein conformational dynamics, protein–ligand affinity, and protein–protein binding free energy calculations."
+    },
+    {
+      "title": "Solid-State Materials & Photophysics",
+      "category": "Solid State Chemistry",
+      "description": "Mechanistic and excited-state computational studies of organic solid-state fluorophores, MOF catalysis, and single-atom porous organic polymers for CO2 fixation."
+    }
+  ],
+  "experience": [
+    { "period": "2025 – present", "role": "Research Assistant Professor", "institution": "University of Pittsburgh, USA" },
+    { "period": "2024 – 2025", "role": "Research Scientist", "institution": "University of Illinois Urbana-Champaign, USA" },
+    { "period": "2019 – 2024", "role": "Postdoctoral Researcher", "institution": "University of Pittsburgh, USA" },
+    { "period": "2017 – 2019", "role": "Postdoctoral Researcher", "institution": "Stockholm University, Sweden" },
+    { "period": "2011 – 2016", "role": "Ph.D. in Physical Chemistry", "institution": "Kyung Hee University, Korea" },
+    { "period": "2008 – 2011", "role": "Research Assistant", "institution": "Institute for Computational Science and Technology (ICST), Vietnam" },
+    { "period": "2004 – 2008", "role": "Bachelor in Chemistry", "institution": "Ho Chi Minh City University of Education, Vietnam" }
+  ],
+  "awards": [
+    { "year": "2018 – 2019", "title": "Carl Tryggers Fellowship (CTS 17:198)", "org": "Carl Tryggers Foundation, Sweden" },
+    { "year": "2016", "title": "Catalysis Science & Technology Poster Prize", "org": "Royal Society of Chemistry" }
+  ],
+  "press_highlights": [
+    {
+      "source": "PittWire",
+      "year": "2023",
+      "title": "Chemistry research feature on synergistic photoredox–pyridoxal radical biocatalysis (Science 2023)",
+      "url": "https://www.pitt.edu/pittwire/features-articles/liu-chemistry-proteins-synthesis",
+      "pub_num": 63
+    },
+    {
+      "source": "C&EN",
+      "year": "2023",
+      "title": "Enzyme–photocatalyst team makes nonnatural amino acids (Science 2023)",
+      "url": "https://cen.acs.org/synthesis/biocatalysis/Enzyme-photocatalyst-team-make-nonnatural/101/i25?utm_source=LatestNews&utm_medium=LatestNews&utm_campaign=CENRSS",
+      "pub_num": 63
+    },
+    {
+      "source": "ChemistryViews",
+      "year": "2022",
+      "title": "Palladium-catalyzed addition of nitroalkanes to unactivated alkenes (ACS Catal. 2022)",
+      "url": "https://www.chemistryviews.org/palladium-catalyzed-addition-of-nitroalkanes-to-alkenes/",
+      "pub_num": 52
+    }
+  ]
+}
