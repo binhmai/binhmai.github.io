@@ -12,7 +12,7 @@
   "tagline": "Computational Catalysis · Data-Driven Catalyst Design",
   "links": [
     { "label": "Email", "href": "mailto:binh.mai@pitt.edu", "icon": "mail", "primary": true },
-    { "label": "Google Scholar", "href": "", "icon": "scholar" },
+    { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=-DYyvb4AAAAJ&hl=en", "icon": "scholar" },
     { "label": "ORCID", "href": "", "icon": "orcid" },
     { "label": "CV (PDF)", "href": "", "icon": "cv" }
   ],
