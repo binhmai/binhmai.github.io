@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 102,
+    "total": 103,
     "year_min": 2010,
     "year_max": 2026,
     "categories": [
@@ -10,7 +10,7 @@
       },
       {
         "name": "Biocatalysis",
-        "count": 14
+        "count": 15
       },
       {
         "name": "Machine Learning",
@@ -49,6 +49,40 @@
     }
   ],
   "publications": [
+    {
+      "num": 103,
+      "year": 2026,
+      "authors": "Qingdong Hu, Cang-Xin Zheng, Binh Khanh Mai, Tian-Ci Wang, Peng Liu*, and Yang Yang*",
+      "title": "Photobiocatalytic Three-Component Radical Coupling Enables Asymmetric Assembly of Congested Contiguous Stereocentres",
+      "journal": "Nat. Chem.",
+      "citation_details": "",
+      "full_citation": "Nat. Chem., 2026.",
+      "doi": "10.1038/s41557-026-02279-3",
+      "url": "https://www.nature.com/articles/s41557-026-02279-3",
+      "extra_links": [],
+      "highlights": [],
+      "categories": [
+        "Biocatalysis"
+      ],
+      "corresponding": false,
+      "equal_contribution": false,
+      "hot_paper": false,
+      "book_chapter": false,
+      "book_note": null,
+      "first_or_cofirst": false,
+      "images": [
+        {
+          "kind": "cover",
+          "src": "assets/images/pubs/pub-103-cover.jpg",
+          "url": ""
+        },
+        {
+          "kind": "toc",
+          "src": "assets/images/pubs/pub-103-toc.jpg",
+          "url": "https://www.nature.com/articles/s41557-026-02279-3"
+        }
+      ]
+    },
     {
       "num": 102,
       "year": 2026,
