@@ -4,7 +4,7 @@
 
 :root {
   --bg: #fafaf8;
-  --bg-alt: #eef0ec;
+  --bg-alt: #f3f4f1;
   --surface: #ffffff;
   --surface-hover: #f8faf9;
   --border: #e5e7e3;
@@ -34,7 +34,7 @@
 
 [data-theme="dark"] {
   --bg: #0c1218;
-  --bg-alt: #111a24;
+  --bg-alt: #101820;
   --surface: #15202b;
   --surface-hover: #1b2836;
   --border: #243342;
