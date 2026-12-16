@@ -654,7 +654,18 @@ a:hover {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
+}
+
+.covers-media-layout > .panel-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.covers-media-layout .press-list {
+  flex: 1;
+  justify-content: space-evenly;
 }
 
 .covers-grid {
