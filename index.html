@@ -57,7 +57,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEP0395GWZ"></script>
   <script>
@@ -87,6 +87,7 @@
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#awards">Fundings &amp; Awards</a>
         <a href="#covers">Covers &amp; Media</a>
@@ -106,6 +107,7 @@
 
     <div id="mobile-nav" class="mobile-nav" hidden>
       <a href="#about">About</a>
+      <a href="#news">News</a>
       <a href="#research">Research</a>
       <a href="#awards">Fundings &amp; Awards</a>
       <a href="#covers">Covers &amp; Media</a>
@@ -145,6 +147,20 @@
             <div class="portrait-loc" id="contact-location">Pittsburgh, PA, USA</div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="section section-alt news-section" id="news">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">News</h2>
+          </div>
+        </div>
+        <div class="panel-card">
+          <ul class="news-list" id="news-list"></ul>
+        </div>
       </div>
     </section>
 
@@ -301,6 +317,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=8" defer></script>
+  <script src="app.js?v=10" defer></script>
 </body>
 </html>

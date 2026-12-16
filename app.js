@@ -111,6 +111,13 @@ async function copyText(text, message) {
   }
 }
 
+function formatInlineLinks(text) {
+  return escapeHtml(text).replace(
+    /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g,
+    `<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>`
+  );
+}
+
 /* ---------- Render Profile ---------- */
 function renderProfile(profile, pubData) {
   document.getElementById("hero-affiliation").textContent = `${profile.institution} · ${profile.department}`;
@@ -181,6 +188,21 @@ function renderProfile(profile, pubData) {
     `
     )
     .join("");
+
+  // News
+  const newsEl = document.getElementById("news-list");
+  if (newsEl) {
+    newsEl.innerHTML = (profile.news || [])
+      .map(
+        (n) => `
+        <li class="news-item">
+          <span class="news-date">${escapeHtml(n.date)}</span>
+          <div class="news-text">${formatInlineLinks(n.text)}</div>
+        </li>
+      `
+      )
+      .join("");
+  }
 
   // Research Grants & Fellowships
   document.getElementById("grants-list").innerHTML = (profile.grants || [])

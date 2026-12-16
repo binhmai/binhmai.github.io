@@ -58,6 +58,20 @@
     { "period": "2008 – 2011", "role": "Research Assistant", "institution": "Institute for Computational Science and Technology (ICST), Vietnam" },
     { "period": "2004 – 2008", "role": "Bachelor in Chemistry", "institution": "Ho Chi Minh City University of Education, Vietnam" }
   ],
+  "news": [
+    {
+      "date": "Dec 2026",
+      "text": "Our joint [Discovery Projects proposal](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP270100255) with Prof. William Donald and Dr. Helen Rutlidge at UNSW Sydney, Australia, has been awarded funding by the Australian Research Council (ARC). Huge congratulations to the entire team!"
+    },
+    {
+      "date": "Dec 2026",
+      "text": "Our collaborative work with Prof. Yang Yang’s group at UC Santa Barbara has been published in [Nature Chemistry](https://www.nature.com/articles/s41557-026-02279-3)."
+    },
+    {
+      "date": "Oct 2026",
+      "text": "Our collaborative work with Prof. Yang Yang’s group at UC Santa Barbara has been published in [Nature Catalysis](https://www.nature.com/articles/s41929-026-01629-1)."
+    }
+  ],
   "grants": [
     {
       "year": "2026–2030",
