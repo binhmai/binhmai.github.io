@@ -506,7 +506,7 @@ a:hover {
 }
 
 .section-alt {
-  background: var(--bg-alt);
+  background: var(--bg);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
