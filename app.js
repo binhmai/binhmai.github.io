@@ -211,7 +211,7 @@ function renderProfile(profile, pubData) {
       <li class="award-item">
         <span class="award-year">${escapeHtml(g.year)}</span>
         <div>
-          <div class="award-title">${escapeHtml(g.title)}</div>
+          <div class="award-title">${g.url ? `<a href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(g.title)} ↗</a>` : escapeHtml(g.title)}</div>
           ${g.project ? `<div class="award-project">${escapeHtml(g.project)}</div>` : ""}
           ${g.role ? `<div class="award-org">${escapeHtml(g.role)}</div>` : ""}
         </div>
