@@ -182,6 +182,22 @@ function renderProfile(profile, pubData) {
     )
     .join("");
 
+  // Research Grants & Fellowships
+  document.getElementById("grants-list").innerHTML = (profile.grants || [])
+    .map(
+      (g) => `
+      <li class="award-item">
+        <span class="award-year">${escapeHtml(g.year)}</span>
+        <div>
+          <div class="award-title">${escapeHtml(g.title)}</div>
+          ${g.project ? `<div class="award-project">${escapeHtml(g.project)}</div>` : ""}
+          ${g.role ? `<div class="award-org">${escapeHtml(g.role)}</div>` : ""}
+        </div>
+      </li>
+    `
+    )
+    .join("");
+
   // Awards
   document.getElementById("awards-list").innerHTML = profile.awards
     .map(

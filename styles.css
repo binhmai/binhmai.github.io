@@ -649,12 +649,18 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* ---------- Journal Covers Gallery ---------- */
+/* ---------- Journal Covers & Media Gallery ---------- */
+.covers-media-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
 .covers-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 300px));
-  justify-content: center;
-  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .cover-card {
@@ -1176,9 +1182,17 @@ sub { bottom: -0.22em; }
   color: var(--text);
 }
 
+.award-project {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text);
+  margin-top: 2px;
+}
+
 .award-org {
   font-size: 0.82rem;
   color: var(--text-muted);
+  margin-top: 2px;
 }
 
 .press-item {
@@ -1372,7 +1386,8 @@ sub { bottom: -0.22em; }
   .hero-portrait-card {
     max-width: 260px;
   }
-  .research-layout {
+  .research-layout,
+  .covers-media-layout {
     grid-template-columns: 1fr;
   }
   .covers-grid {

@@ -58,8 +58,21 @@
     { "period": "2008 – 2011", "role": "Research Assistant", "institution": "Institute for Computational Science and Technology (ICST), Vietnam" },
     { "period": "2004 – 2008", "role": "Bachelor in Chemistry", "institution": "Ho Chi Minh City University of Education, Vietnam" }
   ],
+  "grants": [
+    {
+      "year": "2026–2030",
+      "title": "Australian Research Council (ARC) Discovery Projects",
+      "project": "Mechanistic Design Rules for Aqueous Microdroplet Reactivity",
+      "role": "Partner Investigator (Theory and Simulation) | Under Review"
+    },
+    {
+      "year": "2017–2019",
+      "title": "Carl Tryggers Fellowship, Sweden",
+      "project": "",
+      "role": "Carl Tryggers Foundation (CTS 17:198)"
+    }
+  ],
   "awards": [
-    { "year": "2018 – 2019", "title": "Carl Tryggers Fellowship (CTS 17:198)", "org": "Carl Tryggers Foundation, Sweden" },
     { "year": "2016", "title": "Catalysis Science & Technology Poster Prize", "org": "Royal Society of Chemistry" }
   ],
   "press_highlights": [

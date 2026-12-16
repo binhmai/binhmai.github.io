@@ -57,7 +57,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=8" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEP0395GWZ"></script>
   <script>
@@ -88,8 +88,8 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#research">Research</a>
-        <a href="#awards">Awards &amp; Press</a>
-        <a href="#covers">Covers</a>
+        <a href="#awards">Fundings &amp; Awards</a>
+        <a href="#covers">Covers &amp; Media</a>
         <a href="#publications">Publications</a>
       </nav>
 
@@ -107,8 +107,8 @@
     <div id="mobile-nav" class="mobile-nav" hidden>
       <a href="#about">About</a>
       <a href="#research">Research</a>
-      <a href="#awards">Awards &amp; Press</a>
-      <a href="#covers">Covers</a>
+      <a href="#awards">Fundings &amp; Awards</a>
+      <a href="#covers">Covers &amp; Media</a>
       <a href="#publications">Publications</a>
     </div>
   </header>
@@ -175,39 +175,46 @@
       </div>
     </section>
 
-    <!-- Awards & Press Highlights -->
+    <!-- Fundings & Awards -->
     <section class="section section-alt" id="awards">
       <div class="container">
         <div class="section-header">
           <div>
-            <h2 class="section-title">Awards &amp; Media Highlights</h2>
+            <h2 class="section-title">Fundings &amp; Awards</h2>
           </div>
         </div>
 
         <div class="awards-press-grid">
           <div class="panel-card">
-            <h3 class="card-heading">Awards &amp; Prizes</h3>
+            <h3 class="card-heading">Research Grants &amp; Fellowships</h3>
+            <ul class="awards-list" id="grants-list"></ul>
+          </div>
+
+          <div class="panel-card">
+            <h3 class="card-heading">Awards</h3>
             <ul class="awards-list" id="awards-list"></ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal Covers & Media Gallery -->
+    <section class="section" id="covers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Journal Covers &amp; Media</h2>
+          </div>
+        </div>
+
+        <div class="covers-media-layout">
+          <div class="covers-grid" id="featured-covers-grid"></div>
 
           <div class="panel-card">
             <h3 class="card-heading">Research Highlights in the Press</h3>
             <ul class="press-list" id="press-list"></ul>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Journal Covers Gallery -->
-    <section class="section" id="covers">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Journal Covers</h2>
-          </div>
-        </div>
-
-        <div class="covers-grid" id="featured-covers-grid"></div>
       </div>
     </section>
 
@@ -294,6 +301,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=7" defer></script>
+  <script src="app.js?v=8" defer></script>
 </body>
 </html>
